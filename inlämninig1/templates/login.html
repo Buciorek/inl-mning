@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css')}}"
+    />
+  </head>
+  <body>
+    <form class="mainshit" action="/login" method="post">
+      <h2>Welcome back</h2>
+
+      <label class="coloring" for="username">Username</label>
+      <br />
+      <input
+        class="columnen"
+        type="text"
+        id="username"
+        name="username"
+        required
+      />
+      <br />
+      <label class="coloring" for="password">Password</label>
+      <br />
+
+      <input
+        class="columnen"
+        type="password"
+        id="password"
+        name="password"
+        required
+      />
+      <br />
+      <input class="password" type="submit" value="Sign in" />
+    </form>
+  </body>
+</html>
